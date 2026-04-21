@@ -1463,8 +1463,8 @@ const SEED_PARTS = [
 
 // Data management functions
 const DataManager = {
-  STORAGE_KEY: 'beyblade_x_data',
-  TIMESTAMP_KEY: 'beyblade_x_updated',
+  STORAGE_KEY: 'beyblade_x_data_v2',
+  TIMESTAMP_KEY: 'beyblade_x_updated_v2',
 
   mergeBeybladesWithSeed(storedBeyblades = []) {
     const merged = new Map();
