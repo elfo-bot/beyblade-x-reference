@@ -8,7 +8,7 @@ const SEED_BEYBLADES = [
         id: "valkyrie-volt-s4-70v",
         name: "Valkyrie Volt S4-70V",
         tier: "S",
-        type: "攻擊",
+        type: "Attack",
         stats: { attack: 5, defense: 3, stamina: 3, burst_resistance: 4, weight: 4 },
         blade: "valkyrie",
         ratchet: "volt",
@@ -25,7 +25,7 @@ const SEED_BEYBLADES = [
         id: "perseus-dark-b6-80w",
         name: "Perseus Dark B6-80W",
         tier: "A",
-        type: "防禦",
+        type: "Defense",
         stats: { attack: 2, defense: 5, stamina: 3, burst_resistance: 4, weight: 4 },
         blade: "perseus",
         ratchet: "dark",
@@ -42,7 +42,7 @@ const SEED_BEYBLADES = [
         id: "pegasus-blast-atr",
         name: "Pegasus Blast ATR",
         tier: "A",
-        type: "攻擊",
+        type: "Attack",
         stats: { attack: 5, defense: 2, stamina: 2, burst_resistance: 3, weight: 3 },
         blade: "pegasus",
         ratchet: "blast",
@@ -59,7 +59,7 @@ const SEED_BEYBLADES = [
         id: "soleclips-d5-70tk",
         name: "Soleclips D5-70TK",
         tier: "B",
-        type: "平衡",
+        type: "Balance",
         stats: { attack: 3, defense: 3, stamina: 3, burst_resistance: 3, weight: 3 },
         blade: "soleclips",
         ratchet: "clips",
@@ -76,7 +76,7 @@ const SEED_BEYBLADES = [
         id: "wolf-hunt-f0-60db",
         name: "Wolf Hunt F0-60DB",
         tier: "A",
-        type: "攻擊",
+        type: "Attack",
         stats: { attack: 4, defense: 2, stamina: 2, burst_resistance: 3, weight: 3 },
         blade: "wolf",
         ratchet: "hunt",
@@ -93,7 +93,7 @@ const SEED_BEYBLADES = [
         id: "phenix-flex-z9-80ww",
         name: "Phenix Flex Z9-80WW",
         tier: "A",
-        type: "防禦",
+        type: "Defense",
         stats: { attack: 2, defense: 5, stamina: 3, burst_resistance: 4, weight: 4 },
         blade: "phenix",
         ratchet: "flex",
@@ -110,7 +110,7 @@ const SEED_BEYBLADES = [
         id: "bahamut-blitz-bk1-50i",
         name: "Bahamut Blitz BK1-50I",
         tier: "S",
-        type: "攻擊",
+        type: "Attack",
         stats: { attack: 5, defense: 2, stamina: 2, burst_resistance: 3, weight: 4 },
         blade: "bahamut",
         ratchet: "blitz",
@@ -127,7 +127,7 @@ const SEED_BEYBLADES = [
         id: "night-fort-gv8-70un",
         name: "Night Fort GV8-70UN",
         tier: "A",
-        type: "防禦",
+        type: "Defense",
         stats: { attack: 2, defense: 5, stamina: 3, burst_resistance: 4, weight: 4 },
         blade: "night",
         ratchet: "fort",
@@ -144,7 +144,7 @@ const SEED_BEYBLADES = [
         id: "ragnarage-fe4-55y",
         name: "Ragnarage FE4-55Y",
         tier: "B",
-        type: "平衡",
+        type: "Balance",
         stats: { attack: 3, defense: 3, stamina: 3, burst_resistance: 3, weight: 3 },
         blade: "ragna",
         ratchet: "rage",
@@ -161,7 +161,7 @@ const SEED_BEYBLADES = [
         id: "random-booster-vol10",
         name: "隨機增強包 Vol.10",
         tier: "B",
-        type: "隨機",
+        type: "Balance",
         stats: { attack: 3, defense: 3, stamina: 3, burst_resistance: 3, weight: 3 },
         blade: "various",
         ratchet: "various",
@@ -176,7 +176,7 @@ const SEED_BEYBLADES = [
       id: "cobalt-dragoon-9-60f",
       name: "Cobalt Dragoon 9-60F",
       tier: "S",
-      type: "攻擊",
+      type: "Attack",
       stats: { attack: 5, defense: 3, stamina: 3, burst_resistance: 4, weight: 4 },
       blade: "cobalt",
       ratchet: "dragoon",
@@ -193,7 +193,7 @@ const SEED_BEYBLADES = [
       id: "phoenix-wing-9-60gf-metal",
       name: "Phoenix Wing 9-60GF（金屬塗裝）",
       tier: "S",
-      type: "平衡",
+      type: "Balance",
       stats: { attack: 3, defense: 4, stamina: 4, burst_resistance: 4, weight: 4 },
       blade: "phoenix",
       ratchet: "wing",
@@ -210,7 +210,7 @@ const SEED_BEYBLADES = [
       id: "random-booster-vol3",
       name: "隨機增強包 Vol.3",
       tier: "B",
-      type: "隨機",
+      type: "Balance",
       stats: { attack: 3, defense: 3, stamina: 3, burst_resistance: 3, weight: 3 },
       blade: "various",
       ratchet: "various",
@@ -224,7 +224,7 @@ const SEED_BEYBLADES = [
       id: "random-booster-vol4",
       name: "隨機增強包 Vol.4",
       tier: "B",
-      type: "隨機",
+      type: "Balance",
       stats: { attack: 3, defense: 3, stamina: 3, burst_resistance: 3, weight: 3 },
       blade: "various",
       ratchet: "various",
@@ -238,7 +238,7 @@ const SEED_BEYBLADES = [
       id: "random-booster-vol9",
       name: "隨機增強包 Vol.9",
       tier: "B",
-      type: "隨機",
+      type: "Balance",
       stats: { attack: 3, defense: 3, stamina: 3, burst_resistance: 3, weight: 3 },
       blade: "various",
       ratchet: "various",
@@ -270,7 +270,7 @@ const SEED_BEYBLADES = [
     id: "aero-pegasus-3-70a",
     name: "Aero Pegasus 3-70A",
     tier: "A",
-    type: "平衡",
+    type: "Balance",
     stats: { attack: 3, defense: 3, stamina: 3, burst_resistance: 3, weight: 3 },
     blade: "aero",
     ratchet: "pegasus",
@@ -287,7 +287,7 @@ const SEED_BEYBLADES = [
     id: "wizard-rod-5-70db-ux",
     name: "Wizard Rod 5-70DB (UX)",
     tier: "B",
-    type: "防禦",
+    type: "Defense",
     stats: { attack: 2, defense: 4, stamina: 3, burst_resistance: 3, weight: 3 },
     blade: "wizard",
     ratchet: "rod",
@@ -304,7 +304,7 @@ const SEED_BEYBLADES = [
     id: "sterling-wolf-3-80fb",
     name: "Sterling Wolf 3-80FB",
     tier: "B",
-    type: "平衡",
+    type: "Balance",
     stats: { attack: 3, defense: 3, stamina: 3, burst_resistance: 3, weight: 3 },
     blade: "sterling",
     ratchet: "wolf",
@@ -321,7 +321,7 @@ const SEED_BEYBLADES = [
     id: "samurai-saber-2-70l",
     name: "Samurai Saber 2-70L",
     tier: "A",
-    type: "攻擊",
+    type: "Attack",
     stats: { attack: 4, defense: 2, stamina: 2, burst_resistance: 3, weight: 3 },
     blade: "samurai",
     ratchet: "saber",
@@ -338,7 +338,7 @@ const SEED_BEYBLADES = [
     id: "impact-drake-9-60lr",
     name: "Impact Drake 9-60LR",
     tier: "B",
-    type: "持久",
+    type: "Stamina",
     stats: { attack: 2, defense: 3, stamina: 5, burst_resistance: 3, weight: 3 },
     blade: "impact",
     ratchet: "drake",
@@ -355,7 +355,7 @@ const SEED_BEYBLADES = [
     id: "scorpio-spear-0-70z",
     name: "Scorpio Spear 0-70Z",
     tier: "B",
-    type: "防禦",
+    type: "Defense",
     stats: { attack: 2, defense: 4, stamina: 3, burst_resistance: 3, weight: 3 },
     blade: "scorpio",
     ratchet: "spear",
@@ -372,7 +372,7 @@ const SEED_BEYBLADES = [
     id: "shark-scale-multi",
     name: "Shark Scale (多組件)",
     tier: "B",
-    type: "平衡",
+    type: "Balance",
     stats: { attack: 3, defense: 3, stamina: 3, burst_resistance: 3, weight: 3 },
     blade: "shark",
     ratchet: "scale",
@@ -800,6 +800,163 @@ const SEED_BEYBLADES = [
     set_name: "BX-26 Crimson Garuda 5-70GP 強化組"
   }
 ];
+
+// 使用者指定的發售清單補充（忽略價格與日期，確保頁面可見）
+const SUPPLEMENTAL_RELEASES = [
+  // BX 主線
+  { code: "BX-13", name: "KnightLance 4-80HN", type: "Attack" },
+  { code: "BX-14", name: "Random Booster Vol. 1", type: "Balance" },
+  { code: "BX-16", name: "Random Booster ViperTail Select", type: "Balance" },
+  { code: "BX-20", name: "DranDagger Deck Set", type: "Attack" },
+  { code: "BX-21", name: "HellsChain Deck Set", type: "Balance" },
+  { code: "BX-24", name: "Random Booster Vol. 2", type: "Balance" },
+  { code: "BX-26", name: "UnicornSting 5-60GP", type: "Stamina" },
+  { code: "BX-27", name: "Random Booster SphinxCowl Select", type: "Balance" },
+  { code: "BX-33", name: "WeissTiger 3-60U", type: "Defense" },
+  { code: "BX-34", name: "CobaltDragoon 2-60C", type: "Attack" },
+  { code: "BX-36", name: "Random Booster WhaleWave Select", type: "Balance" },
+  { code: "BX-38", name: "CrimsonGaruda 4-70TP", type: "Stamina" },
+  { code: "BX-39", name: "Random Booster ShelterDrake Select", type: "Balance" },
+  { code: "BX-44", name: "TriceraPress M-85BS", type: "Defense" },
+  { code: "BX-45", name: "SamuraiCalibur 6-70M", type: "Attack" },
+  { code: "BX-46", name: "Battle Entry Set Infinity", type: "Balance" },
+  { code: "BX-49", name: "DranStrike 4-50FF", type: "Attack" },
+
+  // UX 主線
+  { code: "UX-01", name: "DranBuster 1-60A", type: "Attack" },
+  { code: "UX-02", name: "HellsHammer 3-70H", type: "Attack" },
+  { code: "UX-04", name: "Battle Entry Set U", type: "Balance" },
+  { code: "UX-05", name: "Random Booster ShinobiShadow Select", type: "Balance" },
+  { code: "UX-06", name: "LeonCrest 7-60GN", type: "Balance" },
+  { code: "UX-07", name: "PhoenixRudder Deck Set", type: "Stamina" },
+  { code: "UX-10", name: "Customize Set U", type: "Balance" },
+  { code: "UX-12", name: "Random Booster Vol. 5", type: "Balance" },
+  { code: "UX-13", name: "GolemRock 1-60UN", type: "Defense" },
+  { code: "UX-16", name: "Random Booster ClockMirage Select", type: "Balance" },
+  { code: "UX-17", name: "MeteorDragoon 3-70J", type: "Attack" },
+  { code: "UX-18", name: "Random Booster Vol. 8", type: "Balance" },
+  { code: "UX-19", name: "BulletGriffon H", type: "Attack" },
+
+  // CX 主線
+  { code: "CX-01", name: "DranBrave S6-60V", type: "Attack" },
+  { code: "CX-02", name: "WizardArc R4-55LO", type: "Stamina" },
+  { code: "CX-04", name: "Battle Entry Set C", type: "Balance" },
+  { code: "CX-05", name: "Random Booster Vol. 6", type: "Balance" },
+  { code: "CX-06", name: "Random Booster FoxBrush Select", type: "Balance" },
+  { code: "CX-08", name: "Random Booster Vol. 7", type: "Balance" },
+  { code: "CX-11", name: "EmperorMight Deck Set", type: "Balance" },
+  { code: "CX-12", name: "PhoenixFlare Z9-80WW", type: "Defense" },
+  { code: "CX-16", name: "Start Dash Set C", type: "Balance" },
+
+  // 限定發售（戰鬥陀螺本體與套組）
+  { code: "BX-00", name: "DranzerSpiral 3-80T", type: "Balance" },
+  { code: "BX-00", name: "CobaltDrake 4-60F (Metal Coat: Blue)", type: "Attack" },
+  { code: "BX-00", name: "HellsScythe 4-60T (Metal Coat: Gold)", type: "Attack" },
+  { code: "BX-00", name: "DranSword 3-60F (Metal Coat: Bronze)", type: "Attack" },
+  { code: "BX-00", name: "DranSword 3-60F (Metal Coat: Silver)", type: "Attack" },
+  { code: "BX-00", name: "DranSword 3-60F (Metal Coat: Gold)", type: "Attack" },
+  { code: "BX-00", name: "PhoenixFeather", type: "Stamina" },
+  { code: "BX-00", name: "HellsScythe 3-80F (SP X Bey)", type: "Attack" },
+  { code: "BX-00", name: "DranSword 3-60F (Sushiro Ver.)", type: "Attack" },
+  { code: "BX-00", name: "LeonClaw 5-60P (Metal Coat: Gold)", type: "Balance" },
+  { code: "BX-00", name: "SharkEdge 5-60GF (Metal Coat: Blue)", type: "Attack" },
+  { code: "BX-00", name: "DrigerSlash 4-80P", type: "Balance" },
+  { code: "BX-00", name: "HellsChain 5-60HT (Metal Coat: Black)", type: "Balance" },
+  { code: "UX-00", name: "DranBuster 1-60A (Metal Coat: Red)", type: "Attack" },
+  { code: "BX-00", name: "DranSword (Metal Coat: Blue)", type: "Attack" },
+  { code: "UX-00", name: "AeroPegasus 3-70A", type: "Balance" },
+  { code: "BX-00", name: "DranDagger 2-80GP (Metal Coat: Black Giants)", type: "Attack" },
+  { code: "BX-00", name: "CobaltDragoon 2-60C (Metal Coat: Black)", type: "Attack" },
+  { code: "BX-00", name: "Lightning L-Drago 1-60F", type: "Attack" },
+  { code: "UX-00", name: "Dran Deck Starter", type: "Balance" },
+  { code: "BX-00", name: "ShinobiKnife 4-60LF (Metal Coat: Blue)", type: "Attack" },
+  { code: "BX-00", name: "PhoenixWing 9-80DB (Bladers Select Bey)", type: "Stamina" },
+  { code: "BX-00", name: "CobaltDrake 4-60F (Clear Ver.)", type: "Attack" },
+  { code: "UX-00", name: "DranBuster 1-60A (Color Choice Booster)", type: "Attack" },
+  { code: "BX-00", name: "DracielShield 7-60D", type: "Defense" },
+  { code: "BX-00", name: "CrocCrunch 2-60Q", type: "Attack" },
+  { code: "BX-00", name: "Beyblade 25th Anniversary Set", type: "Balance" },
+  { code: "BX-00", name: "MammothTusk 2-80E (Metal Coat: Black)", type: "Defense" },
+  { code: "BX-00", name: "XenoXcalibur 3-60GF", type: "Attack" },
+  { code: "BX-00", name: "Iron Man and Thanos Multipack Set", type: "Balance" },
+  { code: "BX-00", name: "Spider-Man and Venom Multipack Set", type: "Balance" },
+  { code: "BX-00", name: "Luke Skywalker and Darth Vader Multipack Set", type: "Balance" },
+  { code: "BX-00", name: "The Mandalorian and Moff Gideon Multipack Set", type: "Balance" },
+  { code: "BX-00", name: "Optimus Primal and Starscream Multipack Set", type: "Balance" },
+  { code: "BX-00", name: "Optimus Prime and Megatron Multipack Set", type: "Balance" },
+  { code: "BX-00", name: "SamuraiSteel 5-70GF", type: "Attack" },
+  { code: "CX-00", name: "ValkyrieVolt S4-70V (Metal Coat: Gold)", type: "Attack" },
+  { code: "UX-00", name: "KnightMail 3-85BS (Metal Coat: Navy)", type: "Defense" },
+  { code: "BX-00", name: "Rock Leone 6-80GN", type: "Defense" },
+  { code: "BX-00", name: "Spinosaurus and Quetzalcoatlus Multipack Set", type: "Balance" },
+  { code: "BX-00", name: "T. Rex and Mosasaurus Multipack Set", type: "Balance" },
+  { code: "CX-00", name: "PegasusBlast ATr (Metal Coat: Red)", type: "Attack" },
+  { code: "CX-00", name: "WizardArc R4-55LO (Metal Coat: Black)", type: "Stamina" },
+  { code: "CX-00", name: "LeonFang T4-60A (Red Ver.)", type: "Attack" },
+  { code: "UX-00", name: "OrochiCluster 6-60LF", type: "Attack" },
+  { code: "BX-00", name: "DranSword (Metal Coat: Red)", type: "Attack" },
+  { code: "UX-00", name: "AeroPegasus 3-70A (Red Ver.)", type: "Balance" },
+  { code: "BX-00", name: "DranSword 1-60V (Metal Coat: Black J.League Ver.)", type: "Attack" },
+  { code: "BX-00", name: "CobaltDragoon 9-60F (Metal Coat: White J.League Ver.)", type: "Attack" },
+  { code: "BX-00", name: "StormSpriggan 2-70M", type: "Balance" },
+  { code: "UX-00", name: "ScorpioSpear 0-70Z (Metal Coat: Magenta)", type: "Defense" },
+  { code: "CX-00", name: "DranBrave S6-60V (Metal Coat: Black)", type: "Attack" },
+  { code: "UX-00", name: "SamuraiSaber 5-60K (Metal Coat: Samurai Blue Japan National Football Team Ver.)", type: "Attack" },
+  { code: "CX-00", name: "Evangelion Deck Set", type: "Balance" }
+];
+
+function slugifyCatalogName(name) {
+  return name
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 72);
+}
+
+function defaultStatsByType(type) {
+  switch (type) {
+    case 'Attack':
+      return { attack: 4, defense: 2, stamina: 2, burst_resistance: 3, weight: 3 };
+    case 'Defense':
+      return { attack: 2, defense: 4, stamina: 3, burst_resistance: 4, weight: 3 };
+    case 'Stamina':
+      return { attack: 2, defense: 3, stamina: 4, burst_resistance: 3, weight: 3 };
+    default:
+      return { attack: 3, defense: 3, stamina: 3, burst_resistance: 3, weight: 3 };
+  }
+}
+
+function normalizeReleaseKey(code, name) {
+  return `${code}|${name}`.toLowerCase().replace(/[^a-z0-9]+/g, '');
+}
+
+function extractCodeFromSetName(setName) {
+  const match = (setName || '').match(/^[A-Z]{2,3}-\d{2}/);
+  return match ? match[0] : '';
+}
+
+const EXISTING_RELEASE_KEYS = new Set(
+  SEED_BEYBLADES.map((b) => normalizeReleaseKey(extractCodeFromSetName(b.set_name), b.name))
+);
+
+const SUPPLEMENTAL_BEYBLADES = SUPPLEMENTAL_RELEASES
+  .filter((item) => !EXISTING_RELEASE_KEYS.has(normalizeReleaseKey(item.code, item.name)))
+  .map((item) => ({
+    id: `catalog-${item.code.toLowerCase()}-${slugifyCatalogName(item.name)}`,
+    name: item.name,
+    tier: 'B',
+    type: item.type,
+    stats: defaultStatsByType(item.type),
+    blade: 'dran-sword',
+    ratchet: '3-60',
+    bit: 'flat',
+    description: `收錄自 ${item.code} 發售清單。為確保完整性，此條目已加入資料庫（已忽略價格與日期）。`,
+    combos: [],
+    release_date: '',
+    set_name: `${item.code} ${item.name}`
+  }));
+
+const ALL_SEED_BEYBLADES = [...SEED_BEYBLADES, ...SUPPLEMENTAL_BEYBLADES];
 
 const SEED_PARTS = [
   // ===== 刀片 =====
@@ -1309,20 +1466,30 @@ const DataManager = {
   STORAGE_KEY: 'beyblade_x_data',
   TIMESTAMP_KEY: 'beyblade_x_updated',
 
+  mergeBeybladesWithSeed(storedBeyblades = []) {
+    const merged = new Map();
+
+    // Seed first, then overlay stored records so user/AI customizations win.
+    ALL_SEED_BEYBLADES.forEach((b) => merged.set(b.id, b));
+    storedBeyblades.forEach((b) => merged.set(b.id, b));
+
+    return [...merged.values()];
+  },
+
   getData() {
     const stored = localStorage.getItem(this.STORAGE_KEY);
     if (stored) {
       try {
         const parsed = JSON.parse(stored);
         return {
-          beyblades: parsed.beyblades || SEED_BEYBLADES,
+          beyblades: this.mergeBeybladesWithSeed(parsed.beyblades || []),
           parts: parsed.parts || SEED_PARTS
         };
       } catch (e) {
         console.warn('無法解析儲存的資料，使用種子資料');
       }
     }
-    return { beyblades: [...SEED_BEYBLADES], parts: [...SEED_PARTS] };
+    return { beyblades: [...ALL_SEED_BEYBLADES], parts: [...SEED_PARTS] };
   },
 
   saveData(data) {
